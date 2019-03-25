@@ -1,4 +1,24 @@
-Welcome to the forenings_medlemmer wiki!
+Medlemssystemet er designet til foreninger  der er organiseret efter DUF modellen. 
+Systemet understøtter lokalforeninger, afdelinger og en landsforeningen. 
+Det kan håndtere ventelister, invitationer, aktiviteter og betalinger. 
 
-Før du går i gang med at kode så stik endelig forbi [slack](https://codingpirates.signup.team) 
-og fortæl os om det du vil udvikle på, det kan jo tænkes vi allerede er i gang med det. 
+
+Har du spørgsmål til den videre udvikling af systemet sker det på vores 
+[slack](https://codingpirates.signup.team) i kanalen #medlemssystem_dev. 
+Har du en fed ændring så hører vi også gerne dem. 😀 
+
+
+## Vil du hjælpe til?
+Vi tager glædeligt imod pull requests, vi beder dig dog om at læse 
+[CONTRIB.md](CONTRIB.md) først. Den beskriver hvordan du kommer 
+igang med systemet, hvordan du løser issues og krav til pull requests.
+
+Vi sætter naturligvis stor pris på alt hjælp vi får, og en pull request 
+kan altid indløses til en øl til næste PiratBar, kode-dag eller hvis du 
+fanger nogle af os på en bar. 
+Hvis du har brug for hjælp så spørg efter Kristoffer, Per eller Benjamin.
+
+
+
+
+

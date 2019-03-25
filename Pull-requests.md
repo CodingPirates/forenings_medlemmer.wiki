@@ -1,4 +1,3 @@
-## Pull requests
 Pull request er altid velkommen, følgende krav skal dog opfyldes. 
 * [flake](http://flake8.pycqa.org/en/latest/) skal køres på koden. 
 * Alle tests case skal lykkes

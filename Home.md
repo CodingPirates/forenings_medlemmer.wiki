@@ -1,24 +1,24 @@
-Medlemssystemet er designet til foreninger  der er organiseret efter DUF modellen. 
-Systemet understøtter lokalforeninger, afdelinger og en landsforeningen. 
-Det kan håndtere ventelister, invitationer, aktiviteter og betalinger. 
+The members system is designed after the DUF model.
+The system supports local organisations, departments, and one main organisation.
+It can handle waiting lists, invitations, activities and payments.
+
+If you have questions regarding the development of the system, you can ask them on our 
+[slack](https://codingpirates.signup.team) in the channel #medlemssystem_dev. 
+If you have a suggestion for a change, we are very eager to listen. 😀 
 
 
-Har du spørgsmål til den videre udvikling af systemet sker det på vores 
-[slack](https://codingpirates.signup.team) i kanalen #medlemssystem_dev. 
-Har du en fed ændring så hører vi også gerne dem. 😀 
+## Do you want to help?
+We gladly accept pull requests. Although, we kindly ask you to read 
+[Contributions](Contributions) first. It describes how you get started
+with the system, how you resolve issues, and requirements to pull requests.
 
+Of course we appreciate all the help we get, and a pull requst can always
+be exchanged for a beer at the next PiratBar, coding day, or if you find one
+of us at a bar.
 
-## Vil du hjælpe til?
-Vi tager glædeligt imod pull requests, vi beder dig dog om at læse 
-[CONTRIB.md](CONTRIB.md) først. Den beskriver hvordan du kommer 
-igang med systemet, hvordan du løser issues og krav til pull requests.
-
-Vi sætter naturligvis stor pris på alt hjælp vi får, og en pull request 
-kan altid indløses til en øl til næste PiratBar, kode-dag eller hvis du 
-fanger nogle af os på en bar. 
-Hvis du har brug for hjælp så spørg efter Kristoffer, Per eller Benjamin.
+If you need help, you can ask for Kristoffer, Per or Benjamin.
 
 
 
 
-
+[Contributions]: https://github.com/CodingPirates/forenings_medlemmer/wiki/Contributions

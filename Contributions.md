@@ -31,7 +31,7 @@ Once all tests pass it will be deployed to a temporary heroku instance with the 
 ## Communication 
 You can either pick a card from the [project page][project-link], assign yourself and ask for 
 help. You are also more than welcome in our slack where we havde the channel #medlemssystem_dev, 
-join our [slack here][slackInvite]  
+join our [slack here][slackInvite]. You'll be invited shortly after you have requested access to Slack.
 
 [env-file]: https://github.com/Rotendahl/forenings_medlemmer/blob/master/.env.example
 [docker-guide]: https://docs.docker.com/compose/install/

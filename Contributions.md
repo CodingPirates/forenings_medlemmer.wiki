@@ -3,7 +3,8 @@ You are more than welcome to contribute to the system, this guide gives you a
 quick setup for how to create a local development setup and creating a pull request. 
 
 ## Setup guide 
-The system uses docker and thus you must have [docker-compose][docker-guide] installed. 
+The system uses docker and thus you must have [docker-compose][docker-guide] installed.
+If you use Ubuntu 18.04 (LTS), you can use [this guide][docker-ubuntu-guide] to set up Docker. 
 Once docker is installed fork this repo and clone your own repo to your machine. 
 The file [.env.example][env-file] contains all configuration variables, you must 
 copy the file to `.env` and fill out each variable. 
@@ -35,6 +36,7 @@ join our [slack here][slackInvite]. You'll be invited shortly after you have req
 
 [env-file]: https://github.com/Rotendahl/forenings_medlemmer/blob/master/.env.example
 [docker-guide]: https://docs.docker.com/compose/install/
+[docker-ubuntu-guide]: https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-18-04
 [circleCI-link]: https://circleci.com/gh/Rotendahl/workflows/forenings_medlemmer
 [project-link]: https://github.com/CodingPirates/forenings_medlemmer/projects/2
 [slackInvite]: https://slackinvite.codingpirates.dk

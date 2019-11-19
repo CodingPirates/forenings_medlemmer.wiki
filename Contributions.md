@@ -15,7 +15,6 @@ as is, but you can change port, password, etc to your preference.
 $ git clone link_to_your_fork
 $ cd forenings_medlemmer
 $ cp .env.examle .env
-# Open .env in your editor of choice and fill it out
 $ docker-compose up
 ```
 

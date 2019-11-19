@@ -7,7 +7,8 @@ The system uses docker and thus you must have [docker-compose][docker-guide] ins
 If you use Ubuntu 18.04 (LTS), you can use [this guide][docker-ubuntu-guide] to set up Docker. 
 Once docker is installed fork this repo and clone your own repo to your machine. 
 The file [.env.example][env-file] contains all configuration variables, you must 
-copy the file to `.env` and fill out each variable. 
+copy the file to `.env`. The values in the example file are suitable for development purposes 
+as is, but you can change port, password, etc to your preference. 
 
 
 ```bash

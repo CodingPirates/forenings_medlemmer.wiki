@@ -18,4 +18,4 @@ of us at a bar.
 
 If you need help, you can ask for Kristoffer, Per or Benjamin.
 
-[Contributions]: https://github.com/CodingPirates/forenings_medlemmer/wiki/Contributions
+[Contributions]: https://github.com/CodingPirates/forenings_medlemmer/blob/master/.github/CONTRIBUTING.md

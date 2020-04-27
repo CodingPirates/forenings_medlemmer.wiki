@@ -2,7 +2,7 @@
 Alle user stories bør ideelt have en funktionel test (se [[writing tests]] for tekniske detaljer). De user stories der allerede er dækket af en funktionel test er markeret med link til testen.
 
 ## User story: Første kontakt med systemet
-Funktionel test: 
+Funktionel test: [test_create_family.py](members/tests/test_functional/test_create_family.py)
 
 
 *   Far besøger members.codingpirates.dk
@@ -16,7 +16,7 @@ Funktionel test:
 
 
 ## User story: Bliver tilbudt plads i en afdeling og accepterer
-
+Funktionel test: Ikke oprettet endnu.
 
 
 *   Far modtager mail om tilbud om plads i en afdeling
@@ -30,7 +30,7 @@ Funktionel test:
 
 
 ## User story: Bliver tilbudt plads i en afdeling og afslår
-
+Funktionel test: Ikke oprettet endnu.
 
 
 *   Far modtager mail om tilbud om plads i en afdeling
@@ -41,6 +41,7 @@ Funktionel test:
 
 
 ## User story: Tilmelding til aktivitet
+Funktionel test: Ikke oprettet endnu.
 
 *   Far modtager mail med en åben invitation til næste gamejam / eller finder link via Facebook
 *   Far logger på
@@ -56,6 +57,8 @@ Funktionel test:
 ## User story: Kaptajn opretter en ny aktivitet
 
 ### Sæson aktivitet med venteliste
+Funktionel test: Ikke oprettet endnu.
+
 Beskrivelse: Dette vil oprette en sæsonaktivitet, hvor kun inviterede brugere kan tilmelde sig
 
 * Kaptajn logger på admin-modulet
@@ -65,6 +68,8 @@ Beskrivelse: Dette vil oprette en sæsonaktivitet, hvor kun inviterede brugere k
 * Intet flueben i fri tilmelding
 
 ### Sæson aktivitet uden venteliste
+Funktionel test: Ikke oprettet endnu.
+
 Beskrivelse: Dette vil oprette en sæsonaktivitet, hvor alle brugere i alders-målgruppen kan tilmelde sig
 
 * Kaptajn logger på admin-modulet

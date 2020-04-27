@@ -1,11 +1,11 @@
-# User stories
+# User stories for forældre og børn
 
 ## User story: Første kontakt med systemet
 
 
 
 *   Far besøger members.codingpirates.dk
-*   Opretter bruger til sig selv og til sine 1 børn
+*   Opretter bruger til sig selv og til sit ene barn
 *   Opretter et barn mere
 *   Opretter en mor der også kan administrere familien (og få mails)
 *   Find afdelinger i nærheden med korte ventelister
@@ -49,3 +49,40 @@
 *   Han bliver redirected til betalingsside hvor han betaler for både årskontingent og sæson
 *   Han bliver sendt tilbage til aktivitetsside og får at vide at barnet nu er tilmeldt og der er betalt
 *   Han modtager en mail med informationer om tid/sted han skal møde op, samt en mail med faktura
+
+# User stories for kaptajner
+
+## User story: Kaptajn opretter en ny aktivitet
+
+### Sæson aktivitet med venteliste
+Beskrivelse: Dette vil oprette en sæsonaktivitet, hvor kun inviterede brugere kan tilmelde sig
+
+* Kaptajn logger på admin-modulet
+* Kaptajn går ind under Aktiviteter (`admin/members/activity/`) og trykker på "TILFØJ AKTIVITET" knap
+* Alle obligatoriske felter udfyldes
+* Tilmeldingsfrist sættes til 2 uger fra nuværende dato
+* Intet flueben i fri tilmelding
+
+### Sæson aktivitet uden venteliste
+Beskrivelse: Dette vil oprette en sæsonaktivitet, hvor alle brugere i alders-målgruppen kan tilmelde sig
+
+* Kaptajn logger på admin-modulet
+* Kaptajn går ind under Aktiviteter (`admin/members/activity/`) og trykker på "TILFØJ AKTIVITET" knap
+* Alle obligatoriske felter udfyldes
+* Tilmeldingsfrist sættes til 2 uger fra nuværende dato
+* Intet flueben i fri tilmelding
+
+### Endags aktivitet uden venteliste
+
+## User story: Kaptajn inviterer børn til kommende sæson
+
+## Kaptajn undersøger hvor mange tilmeldte der er kommet
+
+## Kaptajn finder mailadresser på alle nuværende medlemmer
+
+# User stories for administratorer
+
+## Oprettelse af ny adminbruger
+## Oprettelse af ny kaptajn
+## Ophævelse af medlemsskab
+## Tilretning af betalingsoplysninger

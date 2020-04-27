@@ -1,7 +1,8 @@
 # User stories for forældre og børn
+Alle user stories bør ideelt have en funktionel test (se [[writing tests]] for tekniske detaljer). De user stories der allerede er dækket af en funktionel test er markeret med link til testen.
 
 ## User story: Første kontakt med systemet
-
+Funktionel test: 
 
 
 *   Far besøger members.codingpirates.dk

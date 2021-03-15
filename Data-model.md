@@ -4,20 +4,9 @@ https://dbdiagram.io/d/6025a40580d742080a3a375c
 
 Comments on the new data model are added directly to the dbdiagram syntax.
 
-## High level description of data model and naming conventions
+## High level description of data model
 
 - Tables and field names are kept in lower case without plural endings
 - Primary keys are named `id`
 
-## Defintions
-
-* Person: A person
-* Family:
-* Association
-* Department
-* Activity
-* Event
-* Payment
-* Waiting list
-
-Person
+See [[Naming conventions]] for more information about the different types of data stored in the data model.

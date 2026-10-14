@@ -11,7 +11,7 @@
 2. Tilmeld børn til sæson
     1. Betale for kontingent/sæson/aktivitet for børn
 3. Tilmeld børn til aktivitet (ikke sæson)
-    2. Betale for kontingent/sæson/aktivitet for børn
+    1. Betale for kontingent/sæson/aktivitet for børn
 4. Find oplysninger om afdeling
 5. Skriv børn på ventelister
 6. Se børns plads på venteliste
